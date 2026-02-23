@@ -1,0 +1,115 @@
+.plwc-form {
+  border: 1px solid #dcdcdc;
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.plwc-row {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.plwc-row label {
+  font-weight: 600;
+}
+
+.plwc-row input,
+.plwc-row select {
+  border: 1px solid #b5b5b5;
+  border-radius: 6px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.plwc-password-wrap {
+  position: relative;
+}
+
+.plwc-toggle-password {
+  position: absolute;
+  right: 8px;
+  top: 34px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.plwc-submit {
+  border: 0;
+  background: #2c7be5;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.plwc-submit[disabled] {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.plwc-message {
+  font-size: 14px;
+}
+
+.plwc-message.error {
+  color: #c0392b;
+}
+
+.plwc-message.success {
+  color: #1f7a3f;
+}
+
+.plwc-spinner {
+  display: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #d9d9d9;
+  border-top: 2px solid #2c7be5;
+  border-radius: 50%;
+  animation: plwcSpin 0.7s linear infinite;
+  margin-left: 8px;
+}
+
+.plwc-form.loading .plwc-spinner {
+  display: inline-block;
+}
+
+.plwc-inline {
+  flex-direction: row;
+  align-items: center;
+}
+
+.plwc-country-selector {
+  max-width: 240px;
+}
+
+.plwc-hidden-email {
+  display: none !important;
+}
+
+@keyframes plwcSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .plwc-form {
+    padding: 12px;
+  }
+
+  .plwc-toggle-password {
+    top: 36px;
+  }
+}
+
+html[dir="rtl"] .plwc-toggle-password {
+  right: auto;
+  left: 8px;
+}
